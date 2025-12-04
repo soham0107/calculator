@@ -1,13 +1,21 @@
 /* theme 1 normal css */
-
 body {
     display: flex;
+    flex-direction: column;
+    /* stack title and calculator vertically */
     justify-content: center;
     align-items: center;
     height: 100vh;
     background: #f2f2f2;
     margin: 0;
     font-family: Arial, sans-serif;
+}
+
+.username {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #222;
 }
 
 /* Animation for buttons */
@@ -28,7 +36,6 @@ body {
 .container {
     display: grid;
     grid-template-columns: repeat(4, 80px);
-    grid-template-rows: auto;
     gap: 10px;
     background: #222;
     padding: 20px;
@@ -64,7 +71,6 @@ body {
 
 .container .equals {
     background: #4d94ff;
-    grid-column: span 1;
 }
 
 .container .equals:active {
@@ -73,6 +79,7 @@ body {
 
 .container .zero {
     grid-column: span 1;
+    /* usually zero spans two columns */
 }
 
 .container .input {
@@ -81,7 +88,8 @@ body {
 
 #input {
     border-radius: 8px;
-    width: 360px;
+    width: 100%;
+    /* fit container */
     height: 50px;
     font-size: large;
     padding: 10px;
